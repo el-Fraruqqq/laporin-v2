@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width,initial-scale=1" name="viewport"/>
+        <title>
+            Buat pengaduan | Laporin
+        </title>
+        <link href="assets/css/style.css" rel="stylesheet"/>
+    </head>
+    <body data-role="" data-root="">
+        <header>
+            <a class="brand" href="index.html">
+                LAPORIN
+                <span>
+                    &bull; Layanan masyarakat
+                </span>
+            </a>
+            <nav>
+                <a href="index.html">
+                    Beranda
+                </a>
+                <a href="pengaduan.html">
+                    Buat laporan
+                </a>
+                <a href="tracking.html">
+                    Lacak
+                </a>
+                <a href="tentang.html">
+                    Tentang
+                </a>
+                <a href="kontak.html">
+                    Kontak
+                </a>
+                <a href="login.html">
+                    Masuk
+                </a>
+                <a href="register.html">
+                    Daftar
+                </a>
+            </nav>
+        </header>
+        <main>
+            <h1>
+                Buat pengaduan
+            </h1>
+            <form data-action="create" enctype="multipart/form-data">
+                <label>
+                    Judul
+                    <input maxlength="150" name="judul" required=""/>
+                </label>
+                <label>
+                    Kategori
+                    <select id="categories" name="kategori" required="">
+                    </select>
+                </label>
+                <label>
+                    Lokasi
+                    <input name="lokasi" required=""/>
+                </label>
+                <label>
+                    Isi laporan
+                    <textarea name="isi" required=""></textarea>
+                </label>
+                <label>
+                    Bukti foto (opsional)
+                    <input accept="image/jpeg,image/png" name="bukti" type="file"/>
+                </label>
+                <label>
+                    <input name="rahasia" type="checkbox" value="1"/>
+                    Rahasia
+                </label>
+                <button>
+                    Kirim laporan
+                </button>
+            </form>
+            <p id="message" role="status">
+            </p>
+        </main>
+        <footer>
+            Laporin &middot; Layanan pengaduan masyarakat
+        </footer>
+        <script defer="" src="assets/js/main.js">
+        </script>
+        <script defer src="assets/js/v2.js"></script>
+    </body>
+</html>
